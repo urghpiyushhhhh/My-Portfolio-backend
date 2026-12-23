@@ -9,28 +9,27 @@ const MONGODB_URI = process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/portfo
 
 const projects = [
   {
-    title: 'Full-Stack ERP Management System',
-    category: 'MERN Stack',
-    role: 'Lead Full-Stack Developer',
-    tags: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'REST APIs'],
+    title: 'Timestamp-Level DSA Lecture RAG Search Engine',
+    category: 'AI & Generative AI',
+    role: 'AI & Backend Developer',
+    tags: ['Python', 'FastAPI', 'RAG', 'Qdrant', 'Groq', 'Sentence Transformers'],
     description: [
-      'Built a complete enterprise resource planning (ERP) system with 3 distinct user roles and JWT-based secure authentication.',
-      'Designed and developed 20+ robust REST APIs using Node.js and Express to manage resource operations.',
-      'Implemented complex role-based authorization rules and secure client-side and server-side protected routes.'
+      'Built an end-to-end timestamp-level RAG search engine for 126 Hinglish/English DSA lectures (68.6 hours), generating 2,933 searchable transcript chunks using Faster-Whisper and Qdrant.',
+      'Engineered hybrid vector search and re-ranking with a 3-layer hallucination guard, reducing indexing time by 97% (55 min to 1.6 min) and model footprint by 98% (4.35 GB to 87 MB).',
+      'Developed a FastAPI web application with instant timestamp search, AI-powered grounded summaries, clickable video citations, rate limiting, and a CLI evaluation pipeline. Achieved 100% in-syllabus recall and off-topic refusal on test sets.'
     ],
     githubLink: 'https://github.com',
     liveLink: ''
   },
   {
-    title: 'WorkFlow — Global HRMS Platform',
-    category: 'Next.js & TypeScript',
-    role: 'Solo Full-Stack Developer',
-    tags: ['Next.js', 'TypeScript', 'React.js', 'Tailwind CSS', 'shadcn/ui', 'AI Integration'],
+    title: 'CoZon',
+    category: 'Full-Stack MERN',
+    role: 'Full-Stack Developer',
+    tags: ['ReactJS', 'Tailwind CSS', 'Node.js', 'Express.js', 'MongoDB'],
     description: [
-      'Architected and solo-developed a mobile-first, role-aware HRMS spanning 15 modules, including onboarding, attendance, leave, payroll, expenses, performance, recruitment, and analytics.',
-      'Implemented role-based access control (RBAC) for 4 distinct user roles (Employee, Manager, HR, Admin), dynamically adapting navigation, dashboards, and approval workflows per role.',
-      'Built an integrated AI HR Copilot via a dedicated API route to provide contextual, in-app assistance to users.',
-      'Structured the codebase into 13 feature-based modules with a mock data layer designed for direct hand-off to a production backend and auth provider.'
+      'Built a full-stack discovery platform using Node.js, Express, and MongoDB, developing 15+ RESTful endpoints for listings, user profiles, and chat management.',
+      'Engineered a WebSocket chat system (ws) with JWT handshake authentication, enabling real-time direct messaging with <100ms latency.',
+      'Implemented an advanced search engine with 8 dynamic filters (rent, location, furnishing, occupancy), indexing MongoDB queries to achieve sub-50ms retrieval speeds.'
     ],
     githubLink: 'https://github.com',
     liveLink: ''
@@ -39,15 +38,15 @@ const projects = [
 
 const experiences = [
   {
-    company: 'Xebia — University Industry Program',
-    role: 'Full Stack Developer Intern (Virtual)',
-    duration: 'June 2026 – July 2026',
-    location: 'Remote',
+    company: 'XEBIA — University Industry Program',
+    role: 'Backend Developer Intern',
+    duration: '06/2026 – 07/2026',
+    location: '',
     points: [
-      'Architected and co-developed a MERN-based University Dashboard featuring 23 distinct functional modules.',
-      'Led an engineering sub-team of four developers for the Course Management Module, coordinating code integration.',
-      'Designed high-performance REST APIs, MongoDB schemas, and pixel-perfect, responsive React user interfaces.',
-      'Adhered strictly to professional Git workflows, peer code reviews, continuous debugging, and Agile methodologies.'
+      'Architected a 23-module MERN-stack University Dashboard to streamline academic and administrative operations.',
+      'Led a 4-member development team in designing and implementing the core Course Management Module.',
+      'Developed RESTful APIs, optimized MongoDB schemas, and integrated backend services with responsive React interfaces.',
+      'Collaborated using Agile methodologies, managed Git workflows, conducted code reviews, and resolved development issues.'
     ]
   }
 ];
