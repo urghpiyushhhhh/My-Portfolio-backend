@@ -18,7 +18,7 @@ const projects = [
       'Engineered hybrid vector search and re-ranking with a 3-layer hallucination guard, reducing indexing time by 97% (55 min to 1.6 min) and model footprint by 98% (4.35 GB to 87 MB).',
       'Developed a FastAPI web application with instant timestamp search, AI-powered grounded summaries, clickable video citations, rate limiting, and a CLI evaluation pipeline. Achieved 100% in-syllabus recall and off-topic refusal on test sets.'
     ],
-    githubLink: 'https://github.com',
+    githubLink: 'https://github.com/urghpiyushhhhh/AI-Engineering-Journey/tree/main/week3/ytscraper',
     liveLink: ''
   },
   {
@@ -31,7 +31,7 @@ const projects = [
       'Engineered a WebSocket chat system (ws) with JWT handshake authentication, enabling real-time direct messaging with <100ms latency.',
       'Implemented an advanced search engine with 8 dynamic filters (rent, location, furnishing, occupancy), indexing MongoDB queries to achieve sub-50ms retrieval speeds.'
     ],
-    githubLink: 'https://github.com',
+    githubLink: 'https://github.com/urghpiyushhhhh/cozon',
     liveLink: ''
   }
 ];
